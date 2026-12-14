@@ -114,7 +114,14 @@ int valor(int *B,int *x,int n){
 }
 
 // funcion que muestra por pantalla la secuencia de decisiones x
-
+void tratar (int *x, int n){
+    int i;
+    printf("\n\t< ");
+    for (i=0;i<n;i++){
+        printf("%d ",x[i]);
+    }
+    printf(">");
+}
 
 
 
